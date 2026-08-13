@@ -1,0 +1,25 @@
+// Godot Android plugin (v2): exposes ActivityManager's memory facts to GDScript.
+// Versions mirror the Godot 4.7 Android build template (config.gradle).
+plugins {
+    id 'com.android.library' version '8.6.1'
+}
+
+android {
+    namespace 'com.twisterckstudio.godot.devicememory'
+    compileSdk 36
+
+    defaultConfig {
+        minSdk 24
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // compileOnly: the engine classes ship in the app's godot-lib; bundling them
+    // into this AAR would duplicate the engine inside the APK.
+    compileOnly files(godotLibPath)
+}

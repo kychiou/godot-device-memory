@@ -1,0 +1,7 @@
+.DS_Store
+.idea/
+.gradle/
+android/build/
+android/local.properties
+android/libs/
+HANDOFF.md
